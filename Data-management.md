@@ -1,3 +1,7 @@
+## Discussion paper
+Add comments like this:
+> Kai: I think this is really good!
+
 ### Current state
 
 There are only the official datasets, described by markdown files with yaml header: https://github.com/wisslab/judaicalink-site/tree/master/content/datasets
