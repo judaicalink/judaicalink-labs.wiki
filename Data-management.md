@@ -41,6 +41,7 @@ Problems:
    - Possible rule: The slug indicates in which dataset a URI has been created for the first time.
    - Any use case for more than one slug?
    - Any use case for one slug used in several datasets for URI coining?  
+> Kai: One slug per dataset will make problems, e.g. when someone want to provide a dataset also based on GND or DBpedia. So we will have to go for a list of slugs per dataset and one slug can occur in several datasets. This means: slug != dataset-identfier.
 - Where goes the provenance? Yaml metadata, RDF, RDF within the files or additionally, provenance on file level or only on dataset level?
 
 Going beyond these datasets:
