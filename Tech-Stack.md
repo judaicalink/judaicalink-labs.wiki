@@ -7,7 +7,7 @@ The Techstack we use for labs.
 * Daphne >= 2.4.1 Port 8000
 * Elastic Search 7.16.2 Port 9200
 * Pubby (SparQL Endpoint)
-* Tomcat >= 10.0.14
+* Tomcat >= 10.0.14 (depreciated, for Fuseki)
 * Apache Jena Fuseki >= 4.3.1
 * Redis (Cache management) >= 5.0.7
 * Monit >= 5.26.0 Port 2812
@@ -20,9 +20,11 @@ The Techstack we use for labs.
 ## Frontend
 * Bootstrap >= 4.4.1
 * Fontawesome >= 5.13.0
+* jQuery >= 3.4.1
+
 
 # To implement
-* Vue.js 
+* Vue.js (CDN 2.6.14)
 * Bootstrap 5
 * Npm
 * Webpack
