@@ -1,4 +1,4 @@
-# Our Techstack
+# Current Techstack
 The Techstack we use for labs.
 
 ## Server
@@ -17,7 +17,7 @@ The Techstack we use for labs.
 * Django version >= 3.0.3
 * pip3  >= 20.0.2
 
-# Frontend
+## Frontend
 * Bootstrap >= 4.4.1
 * Fontawesome >= 5.13.0
 
