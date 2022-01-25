@@ -1,4 +1,4 @@
-## How to handle securty updates:
+How to handle securty updates:
 Check if new issue from dependabot exists. Fix either immedeatly or at the end of the month.
 
 Check security issues a least once month.
