@@ -1,4 +1,4 @@
-How to use the branches on github
+How to use the branches on github.
 
 ## Create a new feature branch: 
 * open a new feature branch and branch out from existing feature branch.
