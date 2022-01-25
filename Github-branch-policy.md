@@ -1,4 +1,4 @@
-How to use the branches on github:
+How to use the branches on github
 
 ## Create a new feature branch: 
 * open a new feature branch and branch out from existing feature branch.
@@ -6,7 +6,7 @@ How to use the branches on github:
 * Merge with the main feature branch, in necessary merge with the main or deployment branch.
 * Close your branch.
 
-## Currently maintained branches:
+## Currently maintained branches
 * main: main branch with new releases.
 * deployment: main branch for the deployment on the server. <- Warning: All changes will be deployed immediately!
 * design: main feature branch fpr design changes. <- Changes for the design go here!
