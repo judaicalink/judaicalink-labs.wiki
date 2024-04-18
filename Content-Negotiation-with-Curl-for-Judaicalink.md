@@ -1,5 +1,3 @@
-# Content Negotiation with Curl for Judaicalink
-
 Content negotiation enables dynamic selection of resource representations based on client preferences. Judaicalink offers diverse formats like HTML, XML, JSON-LD, RDF/XML, and Turtle (TTL) to cater to varied user needs.
 
 You can leverage `curl` to perform content negotiation by specifying the desired content format via the `Accept` header. For instance, to retrieve data in HTML format, set `Accept: text/html`. Similarly, for JSON-LD, RDF/XML, or Turtle, adjust the `Accept` header accordingly.
